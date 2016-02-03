@@ -59,4 +59,4 @@ And edit this to whatever you want it to be, however do make sure that after eve
 ### Step 3: Saving it
 After you've edited it you can just scroll down to where you'll see commit message, the title to it and a description. The title automatically has "Update banphrases.json" which is fine (please just leave it at that). However please do add a description saying what all you added and maybe a why as well.
 
-After that just click the commit changes button and you're done.
+After that just click the commit changes button and you're done :+1:.
