@@ -43,11 +43,11 @@ Command | Function
 !animelist | Returns two anime lists with recommendations
 !forpromoters | Gives you a snipped for promoters.
 !forproducers | We do No longer allow Producers.
+!commands | Gives you a link to the Page of Commands (this page)
 
 ## RDJ (subscriber) Commands
 Command | Function
 ------------ | -------------
-!commands | Gives you a link to the Page of Commands (this page)
 !subsunday | Gives you information about why queue is locked in sunday
 !Residentdj | Gives you a link with information about how to become an RDJ (subscriber) and what perks you get.
 !catfact | Gives you an interesting fact about cats.
