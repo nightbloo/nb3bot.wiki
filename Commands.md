@@ -29,7 +29,7 @@ Command | Function
 !pong | Ping.
 !english | Speak only english in chat. The commands shows you that.
 !shush | Gives you a snipped of out rules.
-!gema | Gives you 2 links to avoid GEMA protected songs.
+!gema | Gives you 2 links to bypass GEMA protected songs.
 !love% | Lets you see how much love% you have with a centain person.
 !roominfo | Gives you a small summary of our Room.
 !lastplayed | Lets you see when this song was last played.
