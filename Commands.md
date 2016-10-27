@@ -56,7 +56,7 @@ Command | Function
 ## MOD commands
 Command | Function
 ------------ | -------------
-!shush | Gives you a snipped of out rules.
+!shush | Gives a snipped of our rules.
 !mute | Mutes a person for a set amount of time.
 !timeout | Times out a person for a set amount of time.
 !ban | Bans a certain peron from the room.
