@@ -28,7 +28,6 @@ Command | Function
 !ping | Pong.
 !pong | Ping.
 !english | Speak only english in chat. The commands shows you that.
-!shush | Gives you a snipped of out rules.
 !gema | Gives you 2 links to bypass GEMA protected songs.
 !love% | Lets you see how much love% you have with a centain person.
 !roominfo | Gives you a small summary of our Room.
@@ -57,6 +56,7 @@ Command | Function
 ## MOD commands
 Command | Function
 ------------ | -------------
+!shush | Gives you a snipped of out rules.
 !mute | Mutes a person for a set amount of time.
 !timeout | Times out a person for a set amount of time.
 !ban | Bans a certain peron from the room.
