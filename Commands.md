@@ -8,6 +8,7 @@ Command | Function
 ------------ | -------------
 !hello | Makes the bot welcome you.
 !song | Gives the information on the Current song.
+!join | makes you join the Roulette ( can only be used when a roulette is active )
 !stream | Lets you see if Nightblue3's stream is Online or not.
 !nyancat | Spawns an Awesome rainbow cat.
 !props | Gives props to the DJ that is playing the current song (props will be given at the end of the song).
