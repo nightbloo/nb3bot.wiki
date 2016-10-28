@@ -58,6 +58,7 @@ Command | Function
 !mute | Mutes a person for a set amount of time.
 !timeout | Times out a person for a set amount of time.
 !ban | Bans a certain peron from the room.
+!roulette | Starts a roulette.
 !streamover | Gives a ping to all DJ's saying that they have to remove troll songs.
 !setcd |Sets the cooldown of a command.
 !setimgtime | Sets a cooldown for images.
