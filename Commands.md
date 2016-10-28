@@ -7,7 +7,6 @@ Next to the Command stands a tap saying what function the command has.
 Command | Function
 ------------ | -------------
 !hello | Makes the bot welcome you.
-!gaben | Sends a photoshopped picture of Gaben.
 !song | Gives the information on the Current song.
 !stream | Lets you see if Nightblue3's stream is Online or not.
 !nyancat | Spawns an Awesome rainbow cat.
@@ -22,9 +21,8 @@ Command | Function
 !css | Gives you 2 links about how to change the Sites CSS with DUBX.
 !background | Gives you a list of people that have Submitted their backgrounds.
 !queue | Gives you a link that shows how to queue a song.
-!hate | Lets you hate a person. When you do they lose 1 heart.
-!love | Lets you love a person. When you do they gain 1 heart.
 !plops | Gives you a Plop.
+!porps | I think you ment props.
 !ping | Pong.
 !pong | Ping.
 !english | Speak only english in chat. The commands shows you that.
