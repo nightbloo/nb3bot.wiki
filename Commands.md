@@ -1,6 +1,9 @@
 All the Commands NightblueBot has are Listed here in order of who can use what command.
 Next to the Command stands a tap saying what function the command has.
 
+##### Short links
+* This page: https://git.io/vPBvd
+* Who is NightBlueBot: https://git.io/v67kH (under construction)
 
 ##  **Non-Sub commands** 
 
