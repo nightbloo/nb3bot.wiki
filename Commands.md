@@ -64,6 +64,7 @@ Command | Function
 !ban | Bans a certain peron from the room.
 !roulette | Starts a roulette.
 !roulettestop | Stops the current roulette, if any. 
+!roulettecheck | Check when mod is able to run next roulette.
 !streamover | Gives a ping to all DJ's saying that they have to remove troll songs.
 !setcd |Sets the cooldown of a command.
 !setimgtime | Sets a cooldown for images.
