@@ -65,6 +65,7 @@ Command | Function
 !roulette | Starts a roulette.
 !roulettestop | Stops the current roulette, if any. 
 !roulettecheck | Check when mod is able to run next roulette.
+!move | Moves the mentioned person to a certain spot, ( !move @example 15 ).
 !streamover | Gives a ping to all DJ's saying that they have to remove troll songs.
 !setcd |Sets the cooldown of a command.
 !setimgtime | Sets a cooldown for images.
