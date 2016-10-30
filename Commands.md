@@ -44,6 +44,7 @@ Command | Function
 !forpromoters | Gives you a snipped for promoters.
 !forproducers | We do No longer allow Producers.
 !commands | Gives you a link to the Page of Commands (this page)
+!rr | Makes you join a russion roulette. 
 
 ## RDJ (subscriber) Commands
 Command | Function
