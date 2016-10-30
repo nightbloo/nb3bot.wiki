@@ -11,7 +11,7 @@ Command | Function
 ------------ | -------------
 !hello | Makes the bot welcome you.
 !song | Gives the information on the Current song.
-!join | makes you join the Roulette ( can only be used when a roulette is active )
+!join | makes you join the Roulette ( can only be used when a roulette is active ) 
 !stream | Lets you see if Nightblue3's stream is Online or not.
 !nyancat | Spawns an Awesome rainbow cat.
 !props | Gives props to the DJ that is playing the current song (props will be given at the end of the song).
@@ -44,7 +44,7 @@ Command | Function
 !forpromoters | Gives you a snipped for promoters.
 !forproducers | We do No longer allow Producers.
 !commands | Gives you a link to the Page of Commands (this page)
-!rr | Makes you join a russion roulette. 
+!rr | Makes you join a russion roulette. ( you need at least 1 prop to play )
 
 ## RDJ (subscriber) Commands
 Command | Function
