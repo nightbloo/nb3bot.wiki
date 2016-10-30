@@ -39,7 +39,6 @@ Command | Function
 !videocheck | Lets you see in what Video this Video / song is available.
 !androidapp | Gives you information about the _unofficial_ Dubtrack app
 !cookie | Gives you a cookie.
-!imgdubsamount | Lets you know how much dubs you need to post an img in chat.
 !clear | Shows you how to clear chat. This helps if your browser gets laggy
 !animelist | Returns two anime lists with recommendations
 !forpromoters | Gives you a snipped for promoters.
@@ -70,6 +69,7 @@ Command | Function
 !setcd |Sets the cooldown of a command.
 !setimgtime | Sets a cooldown for images.
 !imgremovemutetime | Sets the time someone can send images in, otherwise they get muted.
+!imgdubsamount | Lets you know how much dubs you need to post an img in chat.
 > Mods can use all commands.
  
 ### Things to keep in mind.
