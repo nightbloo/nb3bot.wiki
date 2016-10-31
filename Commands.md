@@ -52,7 +52,6 @@ Command | Function
 !Residentdj | Gives you a link with information about how to become an RDJ (subscriber) and what perks you get.
 !catfact | Gives you an interesting fact about cats.
 !nb3fact | Gives you an interesting fact about NB3.
-!rr | Makes you join a russion roulette. ( you need at least 1 prop to play ) ( 10 Minute Cooldown )
 > RDJ's can use all the Non-subscriber commands too.
 
 ## MOD commands
