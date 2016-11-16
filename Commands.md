@@ -27,6 +27,7 @@ Command | Function
 !queue | Gives you a link that shows how to queue a song.
 !plops | Gives you a Plop.
 !porps | I think you ment props.
+!pops | Bubbles go *pop*.
 !ping | Pong.
 !pong | Ping.
 !english | Speak only english in chat. The commands shows you that.
